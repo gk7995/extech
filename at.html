@@ -35,6 +35,22 @@
   <link rel="icon" type="image/png" sizes="512x512" href="images/picture1.png">
   <link rel="apple-touch-icon" type="image/png" sizes="512x512" href="images/picture1.png">
   <style>
+    :root {
+      --bg-color: white;
+      --text-color: black;
+    }
+
+    .oui-viewing {
+      color: var(--text-color);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: black;
+        --text-color: white;
+      }
+    }
+
     @font-face {
       font-family: 'SamsungOne 400';
       src: local('SamsungOne 400'), url('SamsungOne-400.woff') format('woff');
@@ -63,7 +79,7 @@
 <body>
   <main>
     <div class="oui-viewing center-align">
-      <h5 class="black-text">Loading Google Authenticator...</h5>
+      <h5>Loading Google Authenticator...</h5>
     </div>
     <div class="oui-interaction center-align">
       <!--Interaction area-->
